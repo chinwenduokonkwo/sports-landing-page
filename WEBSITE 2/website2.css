@@ -1,0 +1,115 @@
+.container{
+width: 320px;
+margin: 0 auto;
+display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: center;
+
+}
+form{
+display:flex ;
+flex-direction: column;
+
+}
+
+h1{
+font-size: 18px;
+font-family: arial;
+margin-right: 100px;
+}
+form label{
+margin-bottom: 10px;
+font-size: 15px;
+margin-top: 10px;
+
+
+}
+form input[type=text],input[type=password]{
+height: 30px;
+margin:0s 5px;
+border:0.5px solid;
+border-color: rgb(236, 234, 234);
+font-family:Arial, sans-serif;
+padding:7px 15px;
+font-size: 17px;
+width: 250px;
+}
+
+form a{
+color:#7c20df;
+text-decoration: none;
+margin-top: 10px;
+margin-bottom: 10px;
+font-size: 16px;
+}
+form input[type=submit]{
+height: 35px;
+width: 280px;
+border: none;
+background-color: #6400e4;
+color: white;
+font-family: arial;
+border-radius: 2px;
+box-shadow: 0 0 2px #6400e4;
+cursor: pointer;
+}
+
+form input[type=submit]:hover{
+box-shadow: #6400e4;
+transform:translateY(-3px) ;
+}
+
+
+
+
+}
+.footer h3{
+font-size: 14px;
+opacity: 0.9px;
+margin-top:30px ;
+}
+
+.footer .images{
+display: flex;
+align-items: center;
+justify-content: space-around;
+margin-top: 10px;
+gap: 20px
+;
+
+
+}
+
+.footer .images img{
+height: 40px;
+object-fit: cover;
+width: 40px;
+border-width: 1px;
+border-style: solid;
+border-color: aliceblue;
+border-radius: 3px;
+transition: 0.3s ease;
+}
+.footer .images img:hover{
+box-shadow:0 0 5px rgb(196, 184, 211);
+cursor: pointer;
+}
+
+img{
+display: flex;
+justify-content: space-between;
+
+}
+.footer a{
+float: right;
+color: #6400e4;
+margin-top: 10px;
+font-size: 15px;
+
+}
+
+.footer a:hover{
+transform:translateY(1px) ;
+
+}

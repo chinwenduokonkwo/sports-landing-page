@@ -1,0 +1,29 @@
+.side-bar{
+position: fixed;
+left: 0;
+bottom: 0;
+top:55px;
+background-color:white ;
+width: 73px;
+z-index:200;
+}
+
+.side-bar-link{
+height: 80px;
+cursor: pointer;
+display: flex;
+justify-content: center;
+align-items: center;
+margin-bottom: 10px;
+font-size: 10px;
+font-weight: bold;
+flex-direction: column;
+}
+.side-bar-link:hover{
+background-color: rgb(224, 221, 221);
+
+}
+.side-bar-link img{
+height: 37px;
+margin-bottom: 4PX;
+}
